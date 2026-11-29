@@ -1,0 +1,43 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Exclude Malware Classification project
+Malware Classification/
+
+
+# Datasets
+**/malimg_paper_dataset_imgs/
+**/newdata/
+**/sms_spam_collection/
+**/KDD+.txt
+**/data/
+**/datasets/
+*.csv
+*.tsv
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Trained models
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
